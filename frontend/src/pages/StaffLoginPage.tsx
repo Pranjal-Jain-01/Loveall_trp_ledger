@@ -56,21 +56,27 @@ export default function StaffLoginPage() {
         {/* Logo & Brand */}
         <div className="text-center mb-10">
           <Link to="/" className="inline-flex items-center gap-2 mb-6" aria-label="LoveAll Transparency Ledger Home">
-            <svg className="h-10 w-10 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-            </svg>
-            <span className="text-2xl font-semibold text-ink">LoveAll</span>
+            <img
+                  src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                alt="LoveAll Logo"
+                 className="h-20 w-20 object-contain"
+                  />
+            
           </Link>
-          <p className="text-muted text-sm">Transparency Ledger</p>
+          <p className="text-muted text-lg">Transparency Ledger</p>
         </div>
 
         {/* Login Card */}
         <div className="bg-surface border border-default rounded-2xl p-8 shadow-sm">
           {/* Header */}
           <div className="text-center mb-8">
-            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 mb-4">
-              <Shield className="w-7 h-7" />
-            </div>
+            {/* <div className="inline-flex items-center justify-center w-14 h-14 ">
+              <img
+                     src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                alt="LoveAll Logo"
+                 className="h-14 w-14 object-contain"
+                  />
+            </div> */}
             <h1 className="text-2xl font-semibold text-ink">Staff Sign In</h1>
             <p className="mt-2 text-sm text-muted">
               Access your organisation workspace
@@ -162,7 +168,7 @@ export default function StaffLoginPage() {
                 <button
                   type="submit"
                   disabled={isLoading || !email || !password}
-                  className="btn-primary w-full py-3"
+                  className="btn-primary w-full py-3 rounded-lg"
                 >
                   {isLoading ? (
                     <>

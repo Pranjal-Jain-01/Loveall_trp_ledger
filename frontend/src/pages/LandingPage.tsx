@@ -7,22 +7,33 @@ export default function LandingPage() {
       {/* Navigation */}
       <header className="border-b border-default bg-surface/80 backdrop-blur-sm sticky top-0 z-40">
         <nav className="container" aria-label="Main navigation">
-          <div className="flex h-16 items-center justify-between">
+          <div className="flex h-16 items-center justify-between p-11">
             <div className="flex items-center gap-8">
               <Link to="/" className="flex items-center gap-2" aria-label="LoveAll Transparency Ledger Home">
-                <svg className="h-8 w-8 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-                <span className="text-xl font-semibold text-ink">LoveAll</span>
+                <img
+                     src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                alt="LoveAll Logo"
+                 className="h-20 w-20 object-contain"
+                  />
+                
+            
               </Link>
             </div>
             <div className="flex items-center gap-4">
-              <Link to="/donor/verify" className="btn-secondary hidden sm:inline-flex">
+              {/* <Link to="/donor/verify" className="btn-secondary hidden sm:inline-flex">
                 Verify a Receipt
               </Link>
               <Link to="/staff/login" className="btn-primary">
                 Staff Login
-              </Link>
+              </Link> */}
+              <Link to="/" className="flex items-center gap-2" aria-label="LoveAll Transparency Ledger Home">
+                      <img
+                        src="https://atria.edu.in/_next/static/media/Atria-logo.257bk30d0n2ky.png"
+                        alt="LoveAll Logo"
+                        className="h-40 w-40 object-contain"
+                        />
+
+</Link>
             </div>
           </div>
         </nav>
@@ -50,11 +61,11 @@ export default function LandingPage() {
                 Donors verify exactly where their money goes. Organisations prove impact with cryptographic receipts.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Link to="/donor/verify" className="btn-primary w-full sm:w-auto text-base px-6 py-3">
+                <Link to="/donor/verify" className="btn-primary w-full sm:w-auto text-base px-6 py-3 rounded-lg">
                   Verify a Receipt
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                 
                 </Link>
-                <Link to="/staff/login" className="btn-secondary w-full sm:w-auto text-base px-6 py-3">
+                <Link to="/staff/login" className="btn-secondary w-full sm:w-auto text-base px-6 py-3 rounded-lg">
                   Organisation Dashboard
                 </Link>
               </div>
@@ -269,7 +280,7 @@ export default function LandingPage() {
                 </div>
               </div>
               <div className="relative">
-                <div className="aspect-square max-w-md mx-auto bg-gradient-to-br from-brand-100 to-brand-50 rounded-2xl border border-brand-200 flex items-center justify-center">
+                <div className="aspect-square max-w-md mx-auto bg-linear-to-br from-brand-100 to-brand-50 rounded-2xl border border-brand-200 flex items-center justify-center">
                   <svg viewBox="0 0 200 200" className="w-full h-full max-w-xs" aria-hidden="true">
                     <defs>
                       <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -300,11 +311,11 @@ export default function LandingPage() {
               Join organisations worldwide using LoveAll to prove impact and build donor trust.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link to="/staff/login" className="btn-primary text-base px-8 py-3">
+              <Link to="/staff/login" className="btn-primary text-base px-8 py-5 rounded-lg">
                 Get Started Free
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+               
               </Link>
-              <Link to="/donor/verify" className="btn-secondary text-base px-8 py-3">
+              <Link to="/donor/verify" className="btn-secondary text-base px-8 py-5 rounded-lg">
                 Try Verification Demo
               </Link>
             </div>
@@ -318,10 +329,11 @@ export default function LandingPage() {
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div className="md:col-span-2">
               <Link to="/" className="flex items-center gap-2 mb-4" aria-label="LoveAll Transparency Ledger Home">
-                <svg className="h-8 w-8 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-                <span className="text-xl font-semibold text-ink">LoveAll</span>
+                       <img
+                     src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                     alt="LoveAll Logo"
+                     className="h-20 w-20 object-contain"
+                  />
               </Link>
               <p className="text-muted text-sm max-w-xs">
                 Transparency Through Trust. Building a world where every donation is traceable, verifiable, and trusted.

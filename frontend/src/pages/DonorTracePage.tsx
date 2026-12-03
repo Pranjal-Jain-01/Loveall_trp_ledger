@@ -168,10 +168,13 @@ export default function DonorTracePage() {
       {/* Header */}
       <header className="trace-header">
         <a className="trace-brand" href="/" aria-label="LoveAll home">
-          <span className="brand-mark">L</span>
+        <img
+                  src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                alt="LoveAll Logo"
+                 className="h-14 w-14 object-contain"
+                  />
           <span>
-            <strong>LoveAll</strong>
-            <small>TRANSPARENCY THROUGH TRUST</small>
+            <strong>TRANSPARENCY THROUGH TRUST</strong>
           </span>
         </a>
 

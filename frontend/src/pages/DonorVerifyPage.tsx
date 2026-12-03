@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Shield, Search } from 'lucide-react';
+
 
 export default function DonorVerifyPage() {
   const [token, setToken] = useState('');
@@ -19,11 +19,15 @@ export default function DonorVerifyPage() {
       <div className="w-full max-w-md bg-surface rounded-2xl border border-default p-8 shadow-sm">
 
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 mb-4">
-            <Shield className="w-7 h-7" />
+          <div className="inline-flex items-center justify-center w-17 h-17 rounded-2xl text-brand-600 mb-4">
+            <img
+                src="https://static.wixstatic.com/media/58c833_e41b73b444b142959c9ee024374a5ca5~mv2.png/v1/crop/x_112,y_0,w_869,h_557/fill/w_166,h_110,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Love%20All%20Logo_Black_text.png"
+                alt="LoveAll Logo"
+                 className="h-15 w-15 object-contain"
+                />
           </div>
-          <h1 className="text-2xl font-semibold text-ink">LoveAll</h1>
-          <p className="text-sm text-muted mt-1">Transparency Ledger</p>
+        
+          <p className="text-lg text-muted mt-0.5 ">Transparency Ledger</p>
         </div>
 
         <h2 className="text-2xl font-bold text-ink text-center">Verify Your Donation</h2>
@@ -53,14 +57,14 @@ export default function DonorVerifyPage() {
 
           <button
             type="submit"
-            className="btn-primary w-full py-3"
+            className="btn-primary w-full py-3 border-2 rounded-lg"
           >
-            <Search className="w-4 h-4" />
+   
             Verify & Trace Donation
           </button>
         </form>
 
-        <p className="text-xs text-muted/50 text-center mt-6">
+        <p className="text-xs text-muted/50 text-center mt-6 rounded-sm">
           Secure and transparent donation tracking.
         </p>
 
